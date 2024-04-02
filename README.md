@@ -1,5 +1,7 @@
 # First EDA Project Template
-Template for creating ds simple projects
+Template for creating ds simple projects. 
+
+- From README.md file, navigate to other ```.md``` files in the order: [assignment.md](./assignment.md), [workflow.md](./workflow.md) and then [column_names.md](./column_names.md).
 
 ## Requirements
 - pyenv
@@ -31,5 +33,7 @@ pytest
 ```
 This command will execute all the functions in your project that start with the word test.
 
+```
 Feel free to update and make this README file according to your needs!!!
+```
 
