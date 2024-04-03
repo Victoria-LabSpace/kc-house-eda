@@ -18,7 +18,7 @@ analysis techniques and presentation of results to a stakeholder.
 
 1. Create a new repo using this template.
 
-2. Through EDA/statistical analysis above please come up with **AT LEAST 3 insights** regarding the overall data. One should be<br> geographical.
+2. Through EDA/statistical analysis above please come up with **AT LEAST 3 insights** regarding the overall data. One should be geographical.
 
 3. In addition also come up with **AT LEAST 3 recommendations** for your stakeholder.
 
