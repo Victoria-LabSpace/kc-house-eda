@@ -4,8 +4,8 @@ Template for creating ds simple projects.
 - From README.md file, navigate to other ```.md``` files in the order: [assignment.md](./assignment.md), [workflow.md](./workflow.md) and then [column_names.md](./column_names.md).
 
 ## Requirements
-- pyenv
-- python==3.9.12
+- set up pyenv
+- python==3.11.3
 
 ## Setup
 
