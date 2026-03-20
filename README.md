@@ -1,39 +1,78 @@
-# First EDA Project Template
-Template for creating ds simple projects. 
+# KC House EDA Project
 
-- From README.md file, navigate to other ```.md``` files in the order: [assignment.md](./assignment.md), [workflow.md](./workflow.md) and then [column_names.md](./column_names.md).
+## Project Overview
 
-## Requirements
-- set up pyenv
-- python==3.11.3
+This project contains an exploratory data analysis (EDA) of the KC House dataset.
+The goal is to analyze factors influencing house prices and provide data-driven recommendations for a stakeholder.
 
-## Setup
+## Stakeholder
 
-One of the first steps when starting any data science project is to create a virtual environment. For this project you<br> have to create this environment from scratch yourself. However, you should be already familiar with the commands you will<br> need to do so. The general workflow consists of...
+**Name**: Nicole Johnson
+**Type**: Buyer  
 
-- setting the python version locally to 3.11.3
-- creating a virtual environment using the ```venv``` module
-- activating your newly created environment
-- upgrading ```pip``` (This step is not absolutely necessary, but will save you trouble when installing some packages.)
-- installing the required packages via ```pip```
+**Preferences**:  
+- Wants to live in a lively central neighborhood 
+- Prefers houses in the middle price range 
+- Plans to buy within a year.
 
-At the end, you want to make sure that people who are interested in your project can create an identical environment on<br> their own computer in order to be able to run your code without running into errors. Therefore you can create a requirements<br> file and add it to your repository. You can create such a file by running the following command:
+## Dataset
 
-```
-pip freeze > requirements.txt
-```
+The dataset includes information about house prices, location, size and other characteristics.
+- Number of rows: 21613
+- Number of columns: 21
 
-_Note: In rare case such a requirements file created with pip freeze might not ensure that another (especially M1 chip) user can install and execute it properly. This can happen if libraries need to be compiled (e.g. SciPy). Then it also depends on environment variables and the actual system libraries._
+## Project Structure
 
-## Unit testing (Optional)
-If you write python scripts for your data processing methods, you can also write unit tests. In order to run the tests <br>execute in terminal:
+DS_EDA_assignment/
+- 'data/' - data files
+- 'notebooks/' - Jupyter notebooks
+- 'eda_kc_house.ipynb' - main analysis notebook
+- README.md - project description
+- 'requirements.txt' - required Python packages
+- 'assignment.md', 'workflow.md', 'column_names.md' - task description and other project materials
 
-```
-pytest
-```
-This command will execute all the functions in your project that start with the word test.
+## Analytics Performed
 
-```
-Feel free to update and make this README file according to your needs!!!
-```
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Correlation analysis
+- Visualization of relationships between features
+
+## Key Findings
+
+- House size (living area) has a strong positive correlation wih price
+- Location significantly influences house prices
+- Newer houses are not significantly more expensive than older ones
+- Geographical factors influence price, but not in a simple linear way.
+
+## Hypotheses
+
+1. Houses in central locations have higher average prices.
+2. Price increases with house size and distance to neighbors.
+3. New houses don't significantly differ in price but require lower maintenance costs.
+
+## Conclusions
+
+- Larger houses tend to have higher prices, but the difference is moderate.
+- Distance to neighbors has only a minor effect on price.
+- House size and neighborhood characteristics are important, but not decisive factors alone.
+- Newer houses are not significantly more expensive, but they reduce maintenance costs.
+
+## Recommendations
+
+- Focus on central neighborhoods with good infrastructure.
+- Choose mid-range priced houses with larger living areas.
+- Prefer newer houses to reduce maintenance costs.
+- Use data analysis when comparing houses options.
+
+## How to Run the Project
+
+1. Clone the repository.
+2. Install dependencies from 'requirements.txt'.
+3. Open the notebook in Jupyter Notebook or Jupyter Lab
+
+## Author
+This project was completed as part of a data science learning program.
+
+
 
